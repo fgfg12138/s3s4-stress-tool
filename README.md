@@ -11,9 +11,9 @@ Windows 下单独测 **S3（睡眠）/ S4（休眠）** 循环唤醒的小工具
 
 ## 运行与打包
 
-因为版权问题，仓库里**不带 `pwrtest.exe` 和 `.exe` 成品**，需要自己准备一下：
+仓库里**不放 `pwrtest.exe` 和 `.exe` 成品**，用之前自己准备一下：
 
-1. 从装了 **Windows Driver Kit (WDK)** 的电脑里找 `PwrTest.exe`，放进 `tools/pwrtest.exe`（本机如果已经装了 WDK 也不用拷，程序启动后会自己找）。
+1. 从微软官方安装 **Windows Driver Kit (WDK)**（或从已装 WDK 的机器拷一份 `PwrTest.exe`）放到 `tools/pwrtest.exe`；本机如果已经装了 WDK，程序启动后会自己找。
 2. 直接运行源码（需要管理员权限）：
 
 ```cmd
